@@ -116,7 +116,7 @@ nav a:hover {
 /* HEADING BOX */
 
 .heading {
-    height: 240px;
+    height: 300px;
     min-height: 240px;
     background: #191d27;
     border-radius: 18px;
@@ -136,54 +136,6 @@ nav a:hover {
     color: #a5adbb;
     font-size: 11px;
     margin-top: 12px;
-}
-
-/* PROJECTS */
-
-.projects {
-    display: flex;
-    gap: 18px;
-    flex: 1;
-    min-height: 0;
-}
-
-.project-card {
-    flex: 1;
-    min-width: 0;
-    border-radius: 20px;
-    position: relative;
-    overflow: hidden;
-    padding: 30px;
-    display: flex;
-    align-items: flex-end;
-}
-
-.content1 {
-    background: linear-gradient(135deg, #9184f4, #e2a0dc);
-}
-
-.content2 {
-    background: linear-gradient(135deg, #8585f4, #a0a0fa);
-}
-
-.line {
-    width: 55%;
-    height: 18px;
-    background: #343944;
-    border-radius: 6px;
-    margin-bottom: 10px;
-}
-
-.line.short {
-    width: 75%;
-}
-
-.preview {
-    width: 85%;
-    height: 105px;
-    background: #1b202b;
-    border-radius: 12px;
-    margin-top: 30px;
 }
 
 /* RESPONSIVE DESIGN */
@@ -226,14 +178,6 @@ nav a:hover {
         height: 180px;
         min-height: 180px;
     }
-
-    .projects {
-        flex-direction: column;
-    }
-
-    .project-card {
-        min-height: 300px;
-    }
 }
 
 footer{
@@ -241,7 +185,12 @@ footer{
     text-align: center;
     font-size: larger;
 }
-.ANMOL{
+.box{
     display: flex;
     flex-direction: row;
+    height: 100vh;
+    width: 100vw;
+    gap: 5px;
+    align-items: center;
+    padding: 35px;
 }
